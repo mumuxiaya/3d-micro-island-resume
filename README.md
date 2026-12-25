@@ -4,7 +4,8 @@
 
 ## 在线预览
 
-https://4mtbn9w3s773t.doubao.link/app/app_17mky784snc
+- GitHub Pages：https://mumuxiaya.github.io/3d-micro-island-resume/
+- 豆包临时预览：https://4mtbn9w3s773t.doubao.link/app/app_17mky784snc
 
 ## 功能特性
 
