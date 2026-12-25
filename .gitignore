@@ -1,0 +1,9 @@
+# 本地调试截图与自动化脚本
+tools/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
