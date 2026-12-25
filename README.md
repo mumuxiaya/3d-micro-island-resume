@@ -37,6 +37,7 @@ http://localhost:8080
 
 - 微信 / 支付宝账单洞察：https://github.com/mumuxiaya/wechat-alipay-bill-insight
 - 矢量绘图系统：https://github.com/mumuxiaya/vector-drawing-system
+- 矢量绘图在线体验：https://mumuxiaya.github.io/vector-drawing-system/
 
 ## 技术栈
 
