@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>J同学 · 微缩岛屿简历 | 前端工程师 × 自媒体博主</title>
-<meta name="description" content="J同学的交互式3D微缩岛屿简历：南京邮电大学、百度、中国电信、宝马、自媒体五段旅程。" />
+<title>3D微缩岛屿简历项目 | 前端工程师 × 自媒体博主</title>
+<meta name="description" content="3D微缩岛屿简历项目：以交互式3D岛屿呈现南京邮电大学、百度、中国电信、宝马、自媒体五段旅程。" />
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=ZCOOL+KuaiLe&display=swap" />
 <style>
 :root{
@@ -67,6 +67,7 @@ img{display:block;max-width:100%}
 .badge .pulse{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 .hero h1{font-family:"ZCOOL KuaiLe","Noto Sans SC",sans-serif;font-size:clamp(38px,5.4vw,62px);line-height:1.12;letter-spacing:.01em}
+.hero h1.title-long{font-size:clamp(30px,3.8vw,47px);line-height:1.18}
 .hero h1 .grad{background:linear-gradient(120deg,#3b6fe0 10%,#8b5cf6 55%,#fe2c55 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .role{margin-top:12px;font-size:clamp(16px,2vw,21px);font-weight:700;color:var(--ink)}
 .hero .role .sep{color:#9db4cc;margin:0 10px;font-weight:400}
@@ -323,7 +324,7 @@ body:not(.entered) .season-panel{opacity:0;pointer-events:none;transform:transla
 <!-- 导航 -->
 <header class="nav">
   <button class="brand" data-go="home">
-    <span class="logo-dot">J</span><span class="bname">J同学 · 岛屿简历</span>
+    <span class="logo-dot">🏝</span><span class="bname">3D微缩岛屿简历项目</span>
   </button>
   <button class="nav-btn" data-go="map">🗺 岛屿地图</button>
   <button class="nav-btn" data-go="works">🎬 作品放映厅</button>
@@ -336,9 +337,9 @@ body:not(.entered) .season-panel{opacity:0;pointer-events:none;transform:transla
   <div class="hero-card">
     <div class="hero-left">
       <span class="badge"><i class="pulse"></i>3D 微缩岛屿 · 交互式简历</span>
-      <h1>你好，我是<span class="grad">J同学</span></h1>
+      <h1 class="title-long">欢迎来到<br><span class="grad">3D微缩岛屿简历项目</span></h1>
       <div class="role">前端工程师<span class="sep">×</span>自媒体博主</div>
-      <p class="desc">从南京邮电大学出发，在百度、中国电信、宝马写过大量前端代码；如今拿起相机，成为「前端大姐姐」。五座漂浮小岛，装下我的求学、职场与创作旅程——点击岛上的建筑，听听每一段故事。</p>
+      <p class="desc">从南京邮电大学出发，在百度、中国电信、宝马写过大量前端代码；如今拿起相机，成为「前端大姐姐」。五座漂浮小岛串联求学、职场与创作旅程——点击岛上的建筑，查看每一段经历。</p>
       <div class="hero-stats">
         <div class="s"><b>5</b><span>段人生旅程</span></div>
         <div class="s"><b>4年+</b><span>前端开发经验</span></div>
@@ -352,7 +353,7 @@ body:not(.entered) .season-panel{opacity:0;pointer-events:none;transform:transla
     </div>
     <div class="hero-right">
       <div class="avatar-ring">
-        <div class="inner"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DmaJbF5lQoTeszxVzQGcQkzunUy" alt="J同学的3D卡通形象" /></div>
+        <div class="inner"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DmaJbF5lQoTeszxVzQGcQkzunUy" alt="3D微缩岛屿简历项目卡通形象" /></div>
       </div>
       <div class="float-chip c1">💻 Vue / TS</div>
       <div class="float-chip c2">🎬 前端大姐姐</div>
@@ -1386,7 +1387,7 @@ window.addEventListener('resize',()=>{
   composer.setSize(window.innerWidth,window.innerHeight);
 });
 
-/* ================= 飞行的J同学（光遇风：斗篷 / 中长发 / 粉衣） ================= */
+/* ================= 飞行角色（高清立绘） ================= */
 function makeNameSprite(txt){
   const c=document.createElement('canvas'); c.width=256; c.height=80;
   const x=c.getContext('2d');
@@ -1598,7 +1599,6 @@ avatarSprite.position.y=.84;
 avatarSprite.renderOrder=5;
 fig.add(avatarSprite);
 
-const nameSp=makeNameSprite('J同学'); nameSp.position.y=1.9; fig.add(nameSp);
 traveler.scale.setScalar(.72);
 
 /* 岛屿上空的飞行环线 */
@@ -1957,7 +1957,7 @@ islandGroups.forEach((g,ii)=>{
   xm.visible=false; xmasGroups.push(xm);
 });
 
-/* J同学圣诞帽 */
+/* 角色圣诞帽饰 */
 const santaHat=new THREE.Group();
 const hatCone=mesh(new THREE.ConeGeometry(.15,.32,16),xmasRed,0,.16,0,santaHat);
 hatCone.rotation.z=-.16;
